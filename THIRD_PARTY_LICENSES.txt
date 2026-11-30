@@ -1,0 +1,26 @@
+THIRD-PARTY SOFTWARE LICENSES AND NOTICES
+===========================================
+
+Ilaria Gif Maker itself is licensed under Ilaria's Non-Commercial Use License (INCU)
+(see LICENSE.md). It depends on the following third-party software components,
+each governed by its respective license:
+
+1. FFmpeg & FFprobe
+   - License: GNU General Public License v3.0 (GPLv3) / LGPL
+   - Source / Website: https://www.gyan.dev/ffmpeg/builds/ | https://ffmpeg.org/
+
+2. Python
+   - License: Python Software Foundation License Version 2 (PSFLv2)
+   - Source / Website: https://www.python.org/
+
+3. PySide6-Essentials & shiboken6 (Qt 6)
+   - License: GNU Lesser General Public License v3.0 (LGPLv3)
+   - Source / Website: https://www.qt.io/ | https://pypi.org/project/PySide6-Essentials/
+
+4. Pillow
+   - License: MIT-CMU License
+   - Source / Website: https://python-pillow.org/
+
+5. Gifsicle
+   - License: GNU General Public License v2.0 (GPLv2)
+   - Source / Website: https://www.lcdf.org/gifsicle/ | https://eternallybored.org/misc/gifsicle/
